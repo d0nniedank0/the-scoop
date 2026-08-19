@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Scoop — What flavor is your soul?</title>
+<meta name="description" content="Answer 24 quick questions and get the scoop on your soul's flavor. Free, honest, with full receipts.">
+<meta name="theme-color" content="#FFF9F0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍦</text></svg>">
+<meta property="og:title" content="The Scoop — What flavor is your soul?">
+<meta property="og:description" content="Answer 24 quick questions and get the scoop on your soul's flavor. Free, honest, with full receipts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://the-scoop.pages.dev/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="masthead">
+  <span class="brand">🍨 The Scoop</span>
+  <span class="tagline">a free ice cream personality quiz</span>
+</header>
+<main>
+  <section id="view-intro" class="view active">
+    <h1>What flavor is your soul?</h1>
+    <p class="lede">Answer 24 quick questions and The Scoop will tell you — honestly, with full receipts, in the form of ice cream.</p>
+    <div class="card guide">
+      <p class="guide-title">How it works</p>
+      <ol>
+        <li>Answer 24 questions. Be honest — or as honest as you can at 3am.</li>
+        <li>See your full flavor breakdown, not just a label. If it's close, you get a double scoop. If it's a tie, you choose.</li>
+        <li>Share your scoop. Someone in your mentions is going to argue.</li>
+      </ol>
+    </div>
+    <div class="actions">
+      <button id="btn-start" class="btn primary" type="button">Find my flavor</button>
+      <button id="btn-resume" class="btn" type="button" hidden>Continue</button>
+      <button id="result-cta" class="btn" type="button" hidden>See my result</button>
+    </div>
+    <p class="privacy">Your answers live only in your browser. The Scoop keeps no secrets.</p>
+  </section>
+
+  <section id="view-quiz" class="view">
+    <div class="quiz-top">
+      <p id="q-count" class="q-count">Question 1 of 24</p>
+      <div class="q-bar"><div id="q-progress-fill" class="q-fill"></div></div>
+    </div>
+    <p id="q-text" class="q-text"></p>
+    <div id="answer-row" class="answer-row"></div>
+    <div class="quiz-nav">
+      <button id="q-back" class="back" type="button">← back</button>
+      <p class="hint">keys 1–5 work too</p>
+    </div>
+  </section>
+
+  <section id="view-result" class="view">
+    <div id="tie-card" class="card tie-card" hidden>
+      <p class="guide-title">It's a tie!</p>
+      <p id="tie-text"></p>
+      <div id="tie-choices" class="tie-choices"></div>
+    </div>
+    <div id="result-body">
+      <div id="result-stage" class="stage" aria-hidden="true"></div>
+      <p id="result-note" class="chosen-note" hidden></p>
+      <h2 id="result-headline"></h2>
+      <p id="result-sub" class="result-sub"></p>
+      <p id="result-blurb" class="blurb"></p>
+      <p id="result-weekend" class="weekend"></p>
+      <p id="result-topping" class="topping"></p>
+      <div class="bars-wrap">
+        <h3 class="bars-title">The full receipt</h3>
+        <div id="bars" class="bars"></div>
+      </div>
+      <div class="share-wrap">
+        <input id="share-text" type="text" readonly aria-label="Your scoop result text">
+        <div class="share-actions">
+          <button id="btn-copy" class="btn" type="button">Copy</button>
+          <a id="btn-x" class="btn link" href="#" target="_blank" rel="noopener">Share on X</a>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="btn-again" class="btn" type="button">Take it again</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>churned by Daanish of Chaos Collective Labs — may your scoops never melt.</p>
+</footer>
+<script src="js/engine.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

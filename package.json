@@ -1,0 +1,12 @@
+{
+  "name": "the-scoop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Answer 24 quick questions and get the scoop on your soul's flavor. Free, honest, with full receipts.",
+  "scripts": {
+    "test": "node test/engine.test.js && node test/ui.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^30.0.1"
+  }
+}
